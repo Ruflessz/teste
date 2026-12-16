@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Bem-vindos!",
+      "text": "O jogo agora recebe anúncios e banners online.",
+      "start": "2026-12-16",
+      "end": "2026-12-30"
+    }
+  ],
+  "banners": [
+    {
+      "id": "praga",
+      "title": "Praga",
+      "desc": "Time de DoT",
+      "pool": [
+        "iri",
+        "nox"
+      ],
+      "featured": [],
+      "rerun": false
+    },
+    {
+      "id": "corrente",
+      "title": "Corrente",
+      "desc": "Time de Chain / Quickswap",
+      "pool": [
+        "zah",
+        "lyr",
+        "kai"
+      ],
+      "featured": [],
+      "rerun": false
+    },
+    {
+      "id": "reawake",
+      "title": "Reawake",
+      "desc": "Reawake · Ruptura, Crítico & Bombas",
+      "pool": [
+        "sil",
+        "kit"
+      ],
+      "featured": [
+        "sil"
+      ],
+      "rerun": false
+    },
+    {
+      "id": "nicho",
+      "title": "Nicho",
+      "desc": "Suporte & Debuff/Sub-DPS",
+      "pool": [
+        "vel",
+        "mir"
+      ],
+      "featured": [],
+      "rerun": false
+    }
+  ]
+}
