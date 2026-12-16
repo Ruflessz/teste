@@ -3,8 +3,8 @@
   "announcements": [
     {
       "id": "a1",
-      "title": "Bem-vindos!",
-      "text": "O jogo agora recebe anúncios e banners online.",
+      "title": "NOVOS BANNERS  | [RATE-UP!]",
+      "text": "Debut da persobagem [Kitsu] ate dia 24/12!",
       "start": "2026-12-16",
       "end": "2026-12-30"
     }
@@ -42,9 +42,9 @@
         "kit"
       ],
       "featured": [
-        "sil"
+        "kit"
       ],
-      "rerun": false
+      "rerun": true
     },
     {
       "id": "nicho",
